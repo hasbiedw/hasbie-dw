@@ -1,0 +1,281 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+
+header {
+    background: linear-gradient(to right, #0099cc, #006699);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+
+nav {
+    background-color: #003366;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+
+main {
+    padding: 20px;
+}
+
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+
+.beranda img {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+
+.destinasi article {
+    margin-bottom: 30px;
+}
+
+.destinasi img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.destinasi h3 {
+    margin-top: 15px;
+    color: #006699;
+}
+
+.destinasi p {
+    margin-top: 10px;
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #0099cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #006699;
+}
+
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery-container img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.03);
+}
+
+
+.tentang ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.tentang ul li {
+    margin-bottom: 8px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 15px;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    background-color: #0099cc;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #006699;
+}
+
+
+aside {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+.aside-card {
+    margin-top: 20px;
+}
+
+.aside-card ul {
+    margin-left: 20px;
+}
+
+
+footer {
+    background-color: #002244;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-container div {
+    flex: 1;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+    color: #00ccff;
+}
+
+footer hr {
+    margin: 20px 0;
+}
+
+.copyright {
+    text-align: center;
+}
+
+
+
+main section img {
+    margin-bottom: 20px;
+}
+
+main section h2 {
+    margin-top: 20px;
+    color: #006699;
+}
+
+main section p {
+    margin-top: 10px;
+    text-align: justify;
+}
+
+main section ul {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+main section ul li {
+    margin-bottom: 8px;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 35px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+}
